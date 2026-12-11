@@ -5,7 +5,8 @@
 The official Go SDK for the [CoinMarketCap Pro API](https://coinmarketcap.com/api/documentation/).
 
 ## Installation
-
+"ad quality security software update network protocol and unicoin and network connection in supply chain in market cap add to Profile Owner market control canter software developer to security network world support team for world IETF network internet in power energy happy team address security software update enterprise internet network matrix protocol in project in web 3 and markketcoinstar.in power full power green economy up enagy in market cap
+"
 ```bash
 go get github.com/OpenCMC/coinmarketcap-api-go/v6
 ```
