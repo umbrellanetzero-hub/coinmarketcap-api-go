@@ -1,5 +1,6 @@
 # coinmarketcap-api-go
 
+##connettion
 [![Go Reference](https://pkg.go.dev/badge/github.com/OpenCMC/coinmarketcap-api-go/v6.svg)](https://pkg.go.dev/github.com/OpenCMC/coinmarketcap-api-go/v6)
 
 The official Go SDK for the [CoinMarketCap Pro API](https://coinmarketcap.com/api/documentation/).
